@@ -1,0 +1,1197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Pet Projects\\Bankomat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\common\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\common\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\exceptions\\alreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\exceptions\\alreadyexistsexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\exceptions\\oldvalidationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\exceptions\\oldvalidationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\exceptions\\rulevalidationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\exceptions\\rulevalidationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\security\\pinhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\security\\pinhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|f:\\pet projects\\bankomat\\src\\bankomat.persistence\\bankomatdb\\entitytypesconfigurations\\bankaccountentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|solutionrelative:src\\bankomat.persistence\\bankomatdb\\entitytypesconfigurations\\bankaccountentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|f:\\pet projects\\bankomat\\src\\bankomat.persistence\\bankomat.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|solutionrelative:src\\bankomat.persistence\\bankomat.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|f:\\pet projects\\bankomat\\src\\bankomat.persistence\\registerbankomatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|solutionrelative:src\\bankomat.persistence\\registerbankomatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|f:\\pet projects\\bankomat\\src\\bankomat.persistence\\bankomatdb\\bankomatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|solutionrelative:src\\bankomat.persistence\\bankomatdb\\bankomatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\bankomat.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\bankomat.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\bankomat.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\bankomat.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\bankomat.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\bankomat.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\bankomat.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\bankomat.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|f:\\pet projects\\bankomat\\src\\bankomat.persistence\\bankomatdb\\migrations\\20250707181257_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|solutionrelative:src\\bankomat.persistence\\bankomatdb\\migrations\\20250707181257_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\applicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\applicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\infrastructureregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\infrastructureregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\exceptions\\exceptionhandlerdevelopermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\exceptions\\exceptionhandlerdevelopermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\exceptions\\exceptionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\exceptions\\exceptionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\exceptions\\exceptionhandlerwebapplicationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\exceptions\\exceptionhandlerwebapplicationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\exceptions\\exceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\exceptions\\exceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BARYA\\AppData\\Local\\Temp\\Rar$DIa10560.14056\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\authorization\\owneronlyhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\authorization\\owneronlyhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\domain\\bankaccounts\\bankaccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\domain\\bankaccounts\\bankaccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\authorization\\owneronlyrequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\authorization\\owneronlyrequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\application\\domain\\bankaccounts\\queries\\getbalancequeryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\application\\domain\\bankaccounts\\queries\\getbalancequeryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\queries\\getbalancequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\queries\\getbalancequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\application\\domain\\bankaccounts\\queries\\getallbankaccountsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\application\\domain\\bankaccounts\\queries\\getallbankaccountsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|f:\\pet projects\\bankomat\\src\\bankomat.persistence\\bankomatdb\\entitytypesconfigurations\\transactionentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}|src\\Bankomat.Persistence\\Bankomat.Persistence.csproj|solutionrelative:src\\bankomat.persistence\\bankomatdb\\entitytypesconfigurations\\transactionentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\domain\\transactions\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\domain\\transactions\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\domain\\transactions\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\domain\\transactions\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\common\\routs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\common\\routs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\domain\\bankaccounts\\validators\\createbankaccountcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\domain\\bankaccounts\\validators\\createbankaccountcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\createbankaccount\\createbankaccountcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\createbankaccount\\createbankaccountcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\exceptions\\iexceptiontoresponsemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\exceptions\\iexceptiontoresponsemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\exceptions\\iexceptiontoresponsedevelopermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\exceptions\\iexceptiontoresponsedevelopermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\exceptions\\exceptiontoresponsemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\exceptions\\exceptiontoresponsemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\exceptions\\exceptiontoresponsedevelopermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\exceptions\\exceptiontoresponsedevelopermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\core\\domain\\transactions\\common\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\core\\domain\\transactions\\common\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\application\\domain\\transactions\\queries\\gettransactionsbyaccountqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\application\\domain\\transactions\\queries\\gettransactionsbyaccountqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\application\\domain\\bankaccounts\\queries\\getbankaccountbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\application\\domain\\bankaccounts\\queries\\getbankaccountbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\transactions\\queries\\gettransactions\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\transactions\\queries\\gettransactions\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\transactions\\queries\\gettransactions\\gettransactionsbyaccountquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\transactions\\queries\\gettransactions\\gettransactionsbyaccountquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\queries\\bankaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\queries\\bankaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\domain\\transactions\\common\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\domain\\transactions\\common\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\core\\domain\\bankaccounts\\common\\bankaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\core\\domain\\bankaccounts\\common\\bankaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\domain\\bankaccounts\\common\\ibankaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\domain\\bankaccounts\\common\\ibankaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\domain\\bankaccounts\\models\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\domain\\bankaccounts\\models\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\deletebankaccount\\deletebankaccounthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\deletebankaccount\\deletebankaccounthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\deposit\\depositcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\deposit\\depositcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\updatebankaccount\\updatebankaccounthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\updatebankaccount\\updatebankaccounthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\createbankaccount\\createbankaccounthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\createbankaccount\\createbankaccounthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\withdraw\\withdrawcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\withdraw\\withdrawcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\withdraw\\withdrawcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\withdraw\\withdrawcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\deposit\\depositcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\deposit\\depositcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\deletebankaccount\\deletebankaccountcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\deletebankaccount\\deletebankaccountcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\commands\\updatebankaccount\\updatebankaccountcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\commands\\updatebankaccount\\updatebankaccountcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|f:\\pet projects\\bankomat\\src\\bankomat.infrastructure\\core\\common\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}|src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj|solutionrelative:src\\bankomat.infrastructure\\core\\common\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\queries\\getallbankaccountsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\queries\\getallbankaccountsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|f:\\pet projects\\bankomat\\src\\bankomat.application\\domain\\bankaccounts\\queries\\getbankaccountbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B64E808-6AD6-476D-8819-28936C31D72B}|src\\Bankomat.Application\\Bankomat.Application.csproj|solutionrelative:src\\bankomat.application\\domain\\bankaccounts\\queries\\getbankaccountbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\domain\\bankaccounts\\requests\\withdrawrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\domain\\bankaccounts\\requests\\withdrawrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|f:\\pet projects\\bankomat\\src\\bankomat.api\\domain\\bankaccounts\\requests\\depositrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD412108-14B9-46F1-B704-5420A2CE651D}|src\\Bankomat.Api\\Bankomat.Api.csproj|solutionrelative:src\\bankomat.api\\domain\\bankaccounts\\requests\\depositrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\common\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\common\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\common\\ruleresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\common\\ruleresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\common\\ibusinessruleasync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\common\\ibusinessruleasync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|f:\\pet projects\\bankomat\\src\\bankomat.core\\common\\ibusinessrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}|src\\Bankomat.Core\\Bankomat.Core.csproj|solutionrelative:src\\bankomat.core\\common\\ibusinessrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlreadyExistsException.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\AlreadyExistsException.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Exceptions\\AlreadyExistsException.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\AlreadyExistsException.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Exceptions\\AlreadyExistsException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:51:45.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Exceptions\\DomainException.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:51:56.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:52:01.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OldValidationException.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\OldValidationException.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Exceptions\\OldValidationException.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\OldValidationException.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Exceptions\\OldValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:52:02.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RuleValidationException.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\RuleValidationException.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Exceptions\\RuleValidationException.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\RuleValidationException.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Exceptions\\RuleValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:52:02.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Exceptions\\ValidationException.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:52:02.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\Entity.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Common\\Entity.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\Entity.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Common\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T08:37:33.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\appsettings.json",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\appsettings.json",
+              "RelativeToolTip": "src\\Bankomat.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-13T14:15:40.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PinHasher.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Security\\PinHasher.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Security\\PinHasher.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Security\\PinHasher.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Security\\PinHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T09:11:00.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\Program.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Program.cs",
+              "RelativeToolTip": "src\\Bankomat.Api\\Program.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:57:08.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\appsettings.Development.json",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\Bankomat.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-07T17:55:22.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BankAccountEntityTypeConfiguration.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\BankomatDb\\EntityTypesConfigurations\\BankAccountEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Persistence\\BankomatDb\\EntityTypesConfigurations\\BankAccountEntityTypeConfiguration.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\BankomatDb\\EntityTypesConfigurations\\BankAccountEntityTypeConfiguration.cs",
+              "RelativeToolTip": "src\\Bankomat.Persistence\\BankomatDb\\EntityTypesConfigurations\\BankAccountEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T17:22:44.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Bankomat.Persistence.csproj",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\Bankomat.Persistence.csproj",
+              "RelativeDocumentMoniker": "src\\Bankomat.Persistence\\Bankomat.Persistence.csproj",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\Bankomat.Persistence.csproj",
+              "RelativeToolTip": "src\\Bankomat.Persistence\\Bankomat.Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T09:25:28.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GetBalanceQuery.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetBalanceQuery.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetBalanceQuery.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetBalanceQuery.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetBalanceQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T04:57:39.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GetBalanceQueryHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetBalanceQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetBalanceQueryHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetBalanceQueryHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetBalanceQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwBIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T04:59:40.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OwnerOnlyRequirement.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Authorization\\OwnerOnlyRequirement.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Authorization\\OwnerOnlyRequirement.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Authorization\\OwnerOnlyRequirement.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Authorization\\OwnerOnlyRequirement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T11:14:03.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OwnerOnlyHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Authorization\\OwnerOnlyHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Authorization\\OwnerOnlyHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Authorization\\OwnerOnlyHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Authorization\\OwnerOnlyHandler.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T11:15:50.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\Bankomat.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-13T14:15:46.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\BARYA\\AppData\\Local\\Temp\\Rar$DIa10560.14056\\User.cs",
+              "ToolTip": "C:\\Users\\BARYA\\AppData\\Local\\Temp\\Rar$DIa10560.14056\\User.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T17:02:14.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Bankomat.Infrastructure.csproj",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Bankomat.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T09:30:16.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Bankomat.Application.csproj",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Bankomat.Application.csproj",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Bankomat.Application.csproj",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Bankomat.Application.csproj",
+              "RelativeToolTip": "src\\Bankomat.Application\\Bankomat.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-24T17:10:49.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Bankomat.Core.csproj",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Bankomat.Core.csproj",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Bankomat.Core.csproj",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Bankomat.Core.csproj",
+              "RelativeToolTip": "src\\Bankomat.Core\\Bankomat.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-24T17:10:52.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250707181257_InitialMigration.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\BankomatDb\\Migrations\\20250707181257_InitialMigration.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Persistence\\BankomatDb\\Migrations\\20250707181257_InitialMigration.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\BankomatDb\\Migrations\\20250707181257_InitialMigration.cs",
+              "RelativeToolTip": "src\\Bankomat.Persistence\\BankomatDb\\Migrations\\20250707181257_InitialMigration.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T18:12:57.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreateBankAccountCommandValidator.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\BankAccounts\\Validators\\CreateBankAccountCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Domain\\BankAccounts\\Validators\\CreateBankAccountCommandValidator.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\BankAccounts\\Validators\\CreateBankAccountCommandValidator.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Domain\\BankAccounts\\Validators\\CreateBankAccountCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T17:13:42.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ExceptionToResponseDeveloperMapper.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionToResponseDeveloperMapper.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionToResponseDeveloperMapper.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionToResponseDeveloperMapper.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionToResponseDeveloperMapper.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T14:17:52.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ExceptionToResponseMapper.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionToResponseMapper.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionToResponseMapper.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionToResponseMapper.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionToResponseMapper.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAIBJwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T14:17:52.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IExceptionToResponseDeveloperMapper.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\IExceptionToResponseDeveloperMapper.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Exceptions\\IExceptionToResponseDeveloperMapper.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\IExceptionToResponseDeveloperMapper.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Exceptions\\IExceptionToResponseDeveloperMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T14:17:52.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IExceptionToResponseMapper.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\IExceptionToResponseMapper.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Exceptions\\IExceptionToResponseMapper.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\IExceptionToResponseMapper.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Exceptions\\IExceptionToResponseMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T14:17:52.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ExceptionResponse.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionResponse.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionResponse.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionResponse.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T14:17:47.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ExceptionHandlerMiddleware.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerMiddleware.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerMiddleware.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T14:17:32.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ExceptionHandlerWebApplicationExtensions.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerWebApplicationExtensions.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerWebApplicationExtensions.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerWebApplicationExtensions.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerWebApplicationExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T14:17:26.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ExceptionHandlerDeveloperMiddleware.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerDeveloperMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerDeveloperMiddleware.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerDeveloperMiddleware.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Exceptions\\ExceptionHandlerDeveloperMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T14:17:18.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\Transactions\\Common\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Domain\\Transactions\\Common\\ITransactionRepository.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\Transactions\\Common\\ITransactionRepository.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Domain\\Transactions\\Common\\ITransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:14:09.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Core\\Domain\\Transactions\\Common\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Core\\Domain\\Transactions\\Common\\TransactionRepository.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Core\\Domain\\Transactions\\Common\\TransactionRepository.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Core\\Domain\\Transactions\\Common\\TransactionRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBcAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T13:13:04.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "BankAccountRepository.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Core\\Domain\\BankAccounts\\Common\\BankAccountRepository.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Core\\Domain\\BankAccounts\\Common\\BankAccountRepository.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Core\\Domain\\BankAccounts\\Common\\BankAccountRepository.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Core\\Domain\\BankAccounts\\Common\\BankAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T12:36:19.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IBankAccountRepository.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\BankAccounts\\Common\\IBankAccountRepository.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Domain\\BankAccounts\\Common\\IBankAccountRepository.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\BankAccounts\\Common\\IBankAccountRepository.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Domain\\BankAccounts\\Common\\IBankAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T11:19:03.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Core\\Common\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Core\\Common\\UnitOfWork.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Core\\Common\\UnitOfWork.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Core\\Common\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T11:06:01.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GetAllBankAccountsQueryHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetAllBankAccountsQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetAllBankAccountsQueryHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetAllBankAccountsQueryHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetAllBankAccountsQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:42:54.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "GetAllBankAccountsQuery.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetAllBankAccountsQuery.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetAllBankAccountsQuery.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetAllBankAccountsQuery.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetAllBankAccountsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:41:52.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UpdateBankAccountHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\UpdateBankAccount\\UpdateBankAccountHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\UpdateBankAccount\\UpdateBankAccountHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\UpdateBankAccount\\UpdateBankAccountHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\UpdateBankAccount\\UpdateBankAccountHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:40:54.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "UpdateBankAccountCommand.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\UpdateBankAccount\\UpdateBankAccountCommand.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\UpdateBankAccount\\UpdateBankAccountCommand.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\UpdateBankAccount\\UpdateBankAccountCommand.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\UpdateBankAccount\\UpdateBankAccountCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:40:17.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DeleteBankAccountHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\DeleteBankAccount\\DeleteBankAccountHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\DeleteBankAccount\\DeleteBankAccountHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\DeleteBankAccount\\DeleteBankAccountHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\DeleteBankAccount\\DeleteBankAccountHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:39:51.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DeleteBankAccountCommand.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\DeleteBankAccount\\DeleteBankAccountCommand.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\DeleteBankAccount\\DeleteBankAccountCommand.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\DeleteBankAccount\\DeleteBankAccountCommand.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\DeleteBankAccount\\DeleteBankAccountCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:39:34.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CreateBankAccountHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\CreateBankAccount\\CreateBankAccountHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\CreateBankAccount\\CreateBankAccountHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\CreateBankAccount\\CreateBankAccountHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\CreateBankAccount\\CreateBankAccountHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:39:16.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CreateBankAccountCommand.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\CreateBankAccount\\CreateBankAccountCommand.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\CreateBankAccount\\CreateBankAccountCommand.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\CreateBankAccount\\CreateBankAccountCommand.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\CreateBankAccount\\CreateBankAccountCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:38:49.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "WithdrawRequest.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Domain\\BankAccounts\\Requests\\WithdrawRequest.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\Domain\\BankAccounts\\Requests\\WithdrawRequest.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Domain\\BankAccounts\\Requests\\WithdrawRequest.cs",
+              "RelativeToolTip": "src\\Bankomat.Api\\Domain\\BankAccounts\\Requests\\WithdrawRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:32:16.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "DepositRequest.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Domain\\BankAccounts\\Requests\\DepositRequest.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\Domain\\BankAccounts\\Requests\\DepositRequest.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Domain\\BankAccounts\\Requests\\DepositRequest.cs",
+              "RelativeToolTip": "src\\Bankomat.Api\\Domain\\BankAccounts\\Requests\\DepositRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T10:30:58.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "WithdrawCommandHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Withdraw\\WithdrawCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Withdraw\\WithdrawCommandHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Withdraw\\WithdrawCommandHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Withdraw\\WithdrawCommandHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T09:47:11.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "WithdrawCommand.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Withdraw\\WithdrawCommand.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Withdraw\\WithdrawCommand.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Withdraw\\WithdrawCommand.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Withdraw\\WithdrawCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T09:46:49.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DepositCommandHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Deposit\\DepositCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Deposit\\DepositCommandHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Deposit\\DepositCommandHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Deposit\\DepositCommandHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA6wBoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T09:46:21.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "DepositCommand.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Deposit\\DepositCommand.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Deposit\\DepositCommand.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Deposit\\DepositCommand.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Commands\\Deposit\\DepositCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T09:46:04.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "RuleResult.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\RuleResult.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Common\\RuleResult.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\RuleResult.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Common\\RuleResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T08:39:24.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Common\\IUnitOfWork.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\IUnitOfWork.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Common\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T08:39:17.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "IBusinessRuleAsync.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\IBusinessRuleAsync.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Common\\IBusinessRuleAsync.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\IBusinessRuleAsync.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Common\\IBusinessRuleAsync.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T08:38:43.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IBusinessRule.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\IBusinessRule.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Common\\IBusinessRule.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Common\\IBusinessRule.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Common\\IBusinessRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T08:38:38.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "GetBankAccountByIdQueryHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetBankAccountByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetBankAccountByIdQueryHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetBankAccountByIdQueryHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Application\\Domain\\BankAccounts\\Queries\\GetBankAccountByIdQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T08:27:11.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "GetBankAccountByIdQuery.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetBankAccountByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetBankAccountByIdQuery.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetBankAccountByIdQuery.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\GetBankAccountByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T08:25:23.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "BankAccountDto.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\BankAccountDto.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\BankAccountDto.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\BankAccountDto.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\BankAccounts\\Queries\\BankAccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T08:22:27.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "GetTransactionsByAccountQueryHandler.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Application\\Domain\\Transactions\\Queries\\GetTransactionsByAccountQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\Application\\Domain\\Transactions\\Queries\\GetTransactionsByAccountQueryHandler.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\Application\\Domain\\Transactions\\Queries\\GetTransactionsByAccountQueryHandler.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\Application\\Domain\\Transactions\\Queries\\GetTransactionsByAccountQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T07:48:35.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GetTransactionsByAccountQuery.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\Transactions\\Queries\\GetTransactions\\GetTransactionsByAccountQuery.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\Transactions\\Queries\\GetTransactions\\GetTransactionsByAccountQuery.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\Transactions\\Queries\\GetTransactions\\GetTransactionsByAccountQuery.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\Transactions\\Queries\\GetTransactions\\GetTransactionsByAccountQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T07:14:08.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TransactionDto.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\Transactions\\Queries\\GetTransactions\\TransactionDto.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\Domain\\Transactions\\Queries\\GetTransactions\\TransactionDto.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\Domain\\Transactions\\Queries\\GetTransactions\\TransactionDto.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\Domain\\Transactions\\Queries\\GetTransactions\\TransactionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T07:12:20.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TransactionsController.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Domain\\Transactions\\TransactionsController.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\Domain\\Transactions\\TransactionsController.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Domain\\Transactions\\TransactionsController.cs",
+              "RelativeToolTip": "src\\Bankomat.Api\\Domain\\Transactions\\TransactionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T07:05:36.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BankAccountsController.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Domain\\BankAccounts\\BankAccountsController.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\Domain\\BankAccounts\\BankAccountsController.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Domain\\BankAccounts\\BankAccountsController.cs",
+              "RelativeToolTip": "src\\Bankomat.Api\\Domain\\BankAccounts\\BankAccountsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T07:00:09.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Routs.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Common\\Routs.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\Common\\Routs.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Common\\Routs.cs",
+              "RelativeToolTip": "src\\Bankomat.Api\\Common\\Routs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T17:56:50.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TransactionEntityTypeConfiguration.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\BankomatDb\\EntityTypesConfigurations\\TransactionEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Persistence\\BankomatDb\\EntityTypesConfigurations\\TransactionEntityTypeConfiguration.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\BankomatDb\\EntityTypesConfigurations\\TransactionEntityTypeConfiguration.cs",
+              "RelativeToolTip": "src\\Bankomat.Persistence\\BankomatDb\\EntityTypesConfigurations\\TransactionEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T17:22:21.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterBankomatDbContext.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\RegisterBankomatDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Persistence\\RegisterBankomatDbContext.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\RegisterBankomatDbContext.cs",
+              "RelativeToolTip": "src\\Bankomat.Persistence\\RegisterBankomatDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T17:38:55.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Bankomat.Api.csproj",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Bankomat.Api.csproj",
+              "RelativeDocumentMoniker": "src\\Bankomat.Api\\Bankomat.Api.csproj",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Api\\Bankomat.Api.csproj",
+              "RelativeToolTip": "src\\Bankomat.Api\\Bankomat.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-02T17:23:21.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BankomatDbContext.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\BankomatDb\\BankomatDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Persistence\\BankomatDb\\BankomatDbContext.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Persistence\\BankomatDb\\BankomatDbContext.cs",
+              "RelativeToolTip": "src\\Bankomat.Persistence\\BankomatDb\\BankomatDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T17:09:10.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\Transactions\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Domain\\Transactions\\Models\\Transaction.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\Transactions\\Models\\Transaction.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Domain\\Transactions\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T05:01:32.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\BankAccounts\\Models\\BankAccount.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Core\\Domain\\BankAccounts\\Models\\BankAccount.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Core\\Domain\\BankAccounts\\Models\\BankAccount.cs",
+              "RelativeToolTip": "src\\Bankomat.Core\\Domain\\BankAccounts\\Models\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T05:01:16.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "InfrastructureRegistration.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\InfrastructureRegistration.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Infrastructure\\InfrastructureRegistration.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Infrastructure\\InfrastructureRegistration.cs",
+              "RelativeToolTip": "src\\Bankomat.Infrastructure\\InfrastructureRegistration.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T17:16:05.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApplicationRegistration.cs",
+              "DocumentMoniker": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\ApplicationRegistration.cs",
+              "RelativeDocumentMoniker": "src\\Bankomat.Application\\ApplicationRegistration.cs",
+              "ToolTip": "F:\\Pet Projects\\Bankomat\\src\\Bankomat.Application\\ApplicationRegistration.cs",
+              "RelativeToolTip": "src\\Bankomat.Application\\ApplicationRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T17:14:49.473Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

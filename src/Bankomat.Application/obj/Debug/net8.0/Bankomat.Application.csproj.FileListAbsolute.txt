@@ -1,0 +1,17 @@
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\Bankomat.Application.csproj.AssemblyReference.cache
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\Bankomat.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\Bankomat.Application.AssemblyInfoInputs.cache
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\Bankomat.Application.AssemblyInfo.cs
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\Bankomat.Application.csproj.CoreCompileInputs.cache
+F:\Pet Projects\Bankomat\src\Bankomat.Application\bin\Debug\net8.0\Bankomat.Application.deps.json
+F:\Pet Projects\Bankomat\src\Bankomat.Application\bin\Debug\net8.0\Bankomat.Application.dll
+F:\Pet Projects\Bankomat\src\Bankomat.Application\bin\Debug\net8.0\Bankomat.Application.pdb
+F:\Pet Projects\Bankomat\src\Bankomat.Application\bin\Debug\net8.0\Bankomat.Core.dll
+F:\Pet Projects\Bankomat\src\Bankomat.Application\bin\Debug\net8.0\Bankomat.Persistence.dll
+F:\Pet Projects\Bankomat\src\Bankomat.Application\bin\Debug\net8.0\Bankomat.Core.pdb
+F:\Pet Projects\Bankomat\src\Bankomat.Application\bin\Debug\net8.0\Bankomat.Persistence.pdb
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\Bankomat.86ED778E.Up2Date
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\Bankomat.Application.dll
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\refint\Bankomat.Application.dll
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\Bankomat.Application.pdb
+F:\Pet Projects\Bankomat\src\Bankomat.Application\obj\Debug\net8.0\ref\Bankomat.Application.dll

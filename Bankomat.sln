@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bankomat.Api", "src\Bankomat.Api\Bankomat.Api.csproj", "{CD412108-14B9-46F1-B704-5420A2CE651D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bankomat.Application", "src\Bankomat.Application\Bankomat.Application.csproj", "{9B64E808-6AD6-476D-8819-28936C31D72B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bankomat.Core", "src\Bankomat.Core\Bankomat.Core.csproj", "{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bankomat.Infrastructure", "src\Bankomat.Infrastructure\Bankomat.Infrastructure.csproj", "{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bankomat.Persistence", "src\Bankomat.Persistence\Bankomat.Persistence.csproj", "{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD412108-14B9-46F1-B704-5420A2CE651D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD412108-14B9-46F1-B704-5420A2CE651D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD412108-14B9-46F1-B704-5420A2CE651D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD412108-14B9-46F1-B704-5420A2CE651D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B64E808-6AD6-476D-8819-28936C31D72B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B64E808-6AD6-476D-8819-28936C31D72B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B64E808-6AD6-476D-8819-28936C31D72B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B64E808-6AD6-476D-8819-28936C31D72B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CD412108-14B9-46F1-B704-5420A2CE651D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{9B64E808-6AD6-476D-8819-28936C31D72B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{24FAFBCF-1E8C-4A2B-942D-C13FBEDB3A45} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1F4EA1AC-9A61-446E-BA1A-FCDF3FCF294D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{61B27DD5-5EB9-4F18-8DA1-DBAAECBFEAC6} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {756B359D-031B-4BA2-A886-C951424F2065}
+	EndGlobalSection
+EndGlobal
